@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Magnitudes Físicas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Calculadora de Magnitudes Físicas</h1>
+    <h3>Autor: Jorge Eliecer Roca Ospino</h3>
+
+    <div class="container">
+
+        <!-- 1. Velocidad -->
+        <section>
+            <h2>Velocidad</h2>
+            <label>Distancia (m):</label>
+            <input id="distancia" type="number">
+            <label>Tiempo (s):</label>
+            <input id="tiempo" type="number">
+            <button onclick="calcularVelocidad()">Calcular</button>
+            <p id="resVelocidad"></p>
+        </section>
+
+        <!-- 2. Aceleración -->
+        <section>
+            <h2>Aceleración</h2>
+            <label>Velocidad Final (m/s):</label>
+            <input id="vf" type="number">
+            <label>Velocidad Inicial (m/s):</label>
+            <input id="vi" type="number">
+            <label>Tiempo (s):</label>
+            <input id="tA" type="number">
+            <button onclick="calcularAceleracion()">Calcular</button>
+            <p id="resAceleracion"></p>
+        </section>
+
+        <!-- 3. Fuerza -->
+        <section>
+            <h2>Fuerza</h2>
+            <label>Masa (kg):</label>
+            <input id="masa" type="number">
+            <label>Aceleración (m/s²):</label>
+            <input id="ac" type="number">
+            <button onclick="calcularFuerza()">Calcular</button>
+            <p id="resFuerza"></p>
+        </section>
+
+        <!-- 4. Presión -->
+        <section>
+            <h2>Presión</h2>
+            <label>Fuerza (N):</label>
+            <input id="fPres" type="number">
+            <label>Área (m²):</label>
+            <input id="aPres" type="number">
+            <button onclick="calcularPresion()">Calcular</button>
+            <p id="resPresion"></p>
+        </section>
+
+        <!-- 5. Trabajo -->
+        <section>
+            <h2>Trabajo</h2>
+            <label>Fuerza (N):</label>
+            <input id="fTrabajo" type="number">
+            <label>Distancia (m):</label>
+            <input id="dTrabajo" type="number">
+            <button onclick="calcularTrabajo()">Calcular</button>
+            <p id="resTrabajo"></p>
+        </section>
+
+        <!-- 6. Potencia -->
+        <section>
+            <h2>Potencia</h2>
+            <label>Trabajo (J):</label>
+            <input id="trabajoP" type="number">
+            <label>Tiempo (s):</label>
+            <input id="tiempoP" type="number">
+            <button onclick="calcularPotencia()">Calcular</button>
+            <p id="resPotencia"></p>
+        </section>
+
+        <!-- 7. Densidad -->
+        <section>
+            <h2>Densidad</h2>
+            <label>Masa (kg):</label>
+            <input id="masaD" type="number">
+            <label>Volumen (m³):</label>
+            <input id="volD" type="number">
+            <button onclick="calcularDensidad()">Calcular</button>
+            <p id="resDensidad"></p>
+        </section>
+
+        <!-- 8. Energia Potencial -->
+        <section>
+            <h2>Energía Potencial</h2>
+            <label>Masa (kg):</label>
+            <input id="mEP" type="number">
+            <label>Altura (m):</label>
+            <input id="hEP" type="number">
+            <button onclick="calcularEP()">Calcular</button>
+            <p id="resEP"></p>
+        </section>
+
+        <!-- 9. Energia Cinética -->
+        <section>
+            <h2>Energía Cinética</h2>
+            <label>Masa (kg):</label>
+            <input id="mEC" type="number">
+            <label>Velocidad (m/s):</label>
+            <input id="vEC" type="number">
+            <button onclick="calcularEC()">Calcular</button>
+            <p id="resEC"></p>
+        </section>
+
+        <!-- 10. Momento Lineal -->
+        <section>
+            <h2>Momento Lineal</h2>
+            <label>Masa (kg):</label>
+            <input id="mMom" type="number">
+            <label>Velocidad (m/s):</label>
+            <input id="vMom" type="number">
+            <button onclick="calcularMomento()">Calcular</button>
+            <p id="resMomento"></p>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
